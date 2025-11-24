@@ -1,0 +1,21 @@
+<svg width="455" height="454" viewBox="0 0 455 454" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.85" filter="url(#filter0_d_1119_14007)">
+<ellipse cx="227.5" cy="223" rx="190.5" ry="190" fill="url(#paint0_linear_1119_14007)" shape-rendering="crispEdges"/>
+</g>
+<defs>
+<filter id="filter0_d_1119_14007" x="0.400002" y="0.400002" width="454.2" height="453.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="18.3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1119_14007"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1119_14007" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1119_14007" x1="-248.75" y1="-152.25" x2="639.111" y2="75.7479" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0DAF79" stop-opacity="0.69"/>
+<stop offset="1" stop-color="#C3F0FF" stop-opacity="0.19"/>
+</linearGradient>
+</defs>
+</svg>
